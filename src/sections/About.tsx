@@ -17,22 +17,33 @@ import {
 
 // Métricas clave de rendimiento y arquitectura
 const stats = [
-  { label: 'Firmado & Transmisión DTE', value: '90ms - 2s', detail: 'Sincronización síncrona en Node.js', icon: Zap },
-  { label: 'Reducción Deuda Técnica', value: '-50%', detail: 'Reestructuración a Clean Architecture / MVVM', icon: Cpu },
-  { label: 'Rendimiento en Carga', value: '+40%', detail: 'Optimización de consultas SQL y módulos UI', icon: Rocket },
+  { label: 'ERP empresarial', value: 'Multiempresa', detail: 'Flutter, NestJS y PostgreSQL', icon: Zap },
+  { label: 'Facturación electrónica', value: 'DTE v2', detail: 'Integración en el ERP propio', icon: Cpu },
+  { label: 'Carga inicial ITCA', value: '13s a 3s', detail: 'Medición del proyecto institucional', icon: Rocket },
 ];
 
 const experiences = [
   {
-    role: 'Desarrollador Full Stack',
-    company: 'Librería Frenzos',
-    period: 'Abr 2026 – Jun 2026',
+    role: 'Software Developer (Backend)',
+    company: 'GRUPO FLORES SA DE CV',
+    period: 'Ago 2026 – Actualidad',
     highlights: [
-      'Arquitectura cloud desacoplada desplegada en DigitalOcean.',
-      'Firmador DTE autónomo conectado al Ministerio de Hacienda.',
-      'Sistema ERP/POS para 3 giros comerciales y exportación fiscal a Excel.',
+      'Desarrollo y mantenimiento de APIs REST con Node.js, TypeScript y NestJS.',
+      'Autenticación, permisos y acceso a SQL Server y PostgreSQL.',
+      'Pruebas automatizadas y optimización de consultas.',
     ],
-    stack: ['Node.js', 'Flutter', 'PostgreSQL', 'DigitalOcean'],
+    stack: ['Node.js', 'NestJS', 'TypeScript', 'SQL Server'],
+  },
+  {
+    role: 'Desarrollador Full Stack',
+    company: 'ERP empresarial · Proyecto propio',
+    period: 'Abr 2026 – Actualidad',
+    highlights: [
+      'ERP/POS multiempresa con aplicaciones Flutter y backend NestJS.',
+      'Facturación electrónica DTE v2, usuarios y permisos por módulo.',
+      'PostgreSQL, DigitalOcean y distribución de actualizaciones.',
+    ],
+    stack: ['Flutter', 'NestJS', 'PostgreSQL', 'DigitalOcean'],
   },
   {
     role: 'Full Stack & Scrum Master',
@@ -44,16 +55,6 @@ const experiences = [
       'Arquitectura de datos híbrida (Firebase + Supabase + DB Local).',
     ],
     stack: ['Flutter', 'Node.js', 'OpenAI API', 'Docker'],
-  },
-  {
-    role: 'Desarrollador Full Stack',
-    company: 'Bazar Sandri',
-    period: 'Ene 2026 – Feb 2026',
-    highlights: [
-      'Automatización del proceso de facturación de 5 minutos a segundos.',
-      'Aplicación Flutter Desktop (MVVM) optimizada para punto de venta.',
-    ],
-    stack: ['Flutter Desktop', 'Node.js', 'MySQL', 'MVVM'],
   },
 ];
 
@@ -132,7 +133,7 @@ export function About() {
                   <span className="text-slate-500">$</span> cat profile_summary.txt
                 </p>
                 <p className="text-slate-300 text-[11px]">
-                  Especialista en desarrollo backend con <span className="text-blue-400">Node.js</span> y <span className="text-red-400">Laravel</span>. Experiencia implementando firmado digital DTE, transmisión en tiempo real con el Ministerio de Hacienda y arquitecturas distribuidas.
+                  Desarrollo backend con <span className="text-blue-400">Node.js</span>, <span className="text-red-400">NestJS</span> y TypeScript. Trabajo en APIs REST, autenticación, SQL Server y PostgreSQL; también desarrollo un ERP/POS multiempresa con Flutter.
                 </p>
 
                 <p className="text-emerald-400 pt-1">
