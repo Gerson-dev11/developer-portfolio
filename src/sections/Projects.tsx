@@ -38,8 +38,6 @@ import {
   Layout,
   ArrowRight,
   Check,
-  Store,
-  BookOpen,
   CheckCircle,
 } from 'lucide-react';
 
@@ -82,56 +80,6 @@ const TechIcons: Record<string, () => React.ReactElement> = {
 
 // Colección de Proyectos
 const projects = [
-  {
-    id: 1,
-    title: 'Bazar Sandri',
-    description:
-      'Sistema de facturación electrónica con consumidor final, crédito fiscal y notas de crédito.',
-    longDescription:
-      'Sistema de facturación desarrollado para el Bazar Sandri que permite facturación electrónica para consumidor final y crédito fiscal, con soporte para notas de crédito. La aplicación de escritorio fue desarrollada en Flutter y Node.js usando arquitectura MVC, garantizando rapidez y eficiencia. Hosting desplegado en DigitalOcean. Desarrollé integralmente el sistema Full Stack.',
-    image: 'bazarsandri.png',
-    category: 'fullstack',
-    technologies: ['Flutter', 'Dart', 'Node.js', 'PostgreSQL', 'DigitalOcean', 'Express','MVVM', 'REST API'],
-    features: [
-      'Facturación electrónica consumidor final',
-      'Facturación crédito fiscal',
-      'Notas de crédito',
-      'Arquitectura MVC',
-      'Hosting en DigitalOcean',
-    ],
-    github: 'https://github.com',
-    demo: null,
-    icon: Store,
-    color: '#02569B',
-    isPrivate: true,
-    isInProgress: false,
-    role: 'Full Stack Developer',
-  },
-  {
-    id: 2,
-    title: 'Frenzo Librería',
-    description:
-      'Sistema de facturación electrónica para librería con gestión de inventario y clientes.',
-    longDescription:
-      'Sistema de facturación desarrollado para Frenzo Librería que permite facturación electrónica, gestión de inventario en tiempo real, control de clientes y generación de reportes. Desarrollado con Flutter, Node.js y PostgreSQL, con una arquitectura escalable y moderna.',
-    image: 'frenzos.png',
-    category: 'fullstack',
-    technologies: ['Flutter', 'Dart', 'Node.js', 'PostgreSQL', 'Express', 'REST API', 'MVVM'],
-    features: [
-      'Facturación electrónica',
-      'Gestión de inventario',
-      'Control de clientes',
-      'Reportes y estadísticas',
-      'Arquitectura escalable',
-    ],
-    github: 'https://github.com',
-    demo: null,
-    icon: BookOpen,
-    color: '#6C5CE7',
-    isPrivate: true,
-    isInProgress: false,
-    role: 'Full Stack Developer',
-  },
   {
     id: 3,
     title: 'EduEmotions IA - ITCA FEPADE',
